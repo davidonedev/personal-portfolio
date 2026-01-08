@@ -123,7 +123,7 @@ const education: ExperienceType[] = [
 
 const experience: ExperienceType[] = [
   {
-    year: '06/2024 – o momento',
+    year: '06/2024 – 01/12/2025',
     title: 'UX Designer & Frontend Developer',
     institute: 'Bosch Brasil',
     desc: 'Atuando na criação e evolução de interfaces modernas, acessíveis e centradas no usuário. Experiência com Design Systems, prototipação de baixa e alta fidelidade no Figma, reutilização de componentes, manutenção de sistemas e colaboração via Azure, sempre alinhando design, usabilidade e qualidade técnica.',
