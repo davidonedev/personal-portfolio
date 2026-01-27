@@ -31,7 +31,6 @@ import {
   Settings,
   Smartphone,
   User,
-  Linkedin,
 } from 'lucide-react';
 
 const navLinks: LinksType[] = [
