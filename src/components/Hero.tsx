@@ -68,7 +68,7 @@ export const Hero = () => {
             className="flex items-center gap-2"
           >
             <Download className="h-4 w-4" />
-            Download CV
+            Download CV teste
           </a>
         </Button> */}
       </motion.div>
