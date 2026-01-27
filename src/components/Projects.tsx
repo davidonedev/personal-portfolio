@@ -37,7 +37,7 @@ export const Projects = () => {
         id="projects"
         >
             <SectionHeader 
-            title="Meus Projetos22"
+            title="Meus Projetos"
             subtitle="Projetos"
             />
 

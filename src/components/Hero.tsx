@@ -57,7 +57,7 @@ export const Hero = () => {
       <motion.div variants={fadeUp} className="mt-5 flex gap-2">
         <Button asChild>
           <a className="cursor-pointer" href="#projects">
-            Meus Projetos10
+            Meus Projetos
           </a>
         </Button>
 
