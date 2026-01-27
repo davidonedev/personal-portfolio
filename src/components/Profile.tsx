@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 /**
  * Constants
  */
-import { socialLinks } from "@/constants";
+import { socialLinks } from "@/components/constants/index";
 
 export const Profile = () => {
   return (
@@ -33,39 +33,35 @@ export const Profile = () => {
 
         <div className="mt-6">
           <p className="text-sm text-neutral-300">Especialista:</p>
-          <p className="text-lg capitalize">UI/UX designer & frontend developer</p>
-        </div>
-        
-        {/* <div>
-          <p className="text-sm text-neutral-300">Sou de:</p>
-          <p className="text-lg capitalize">Hortolândia, SP</p>
-        </div> */}
-        
-
-        <div className="flex gap-3 pt-2 
-        text-neutral-500">
-            {socialLinks.map((social, i) => {
-                const Icon = social.icon;
-
-                return (
-                    <a key={i} 
-                    href={social.link}
-                    className="hover:text-primary border-2 
-                    border-neutral-500 p-2 rounded-full 
-                    hover:border-primary trasition 
-                    duration-200"
-                    >
-                        <Icon className="size-6"/>
-                    </a>
-                );
-            })}
+          <p className="text-lg capitalize">
+            UI/UX designer & frontend developer
+          </p>
         </div>
 
-        <Button
-        asChild
-        className="mt-2 cursor-pointer" 
-        size="lg"
+        <div
+          className="flex gap-3 pt-2 
+        text-neutral-500"
         >
+          {socialLinks.map((social, i) => {
+            const Icon = social.icon;
+
+            return (
+              <a
+                key={i}
+                href={social.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-primary border-2 
+               border-neutral-500 p-2 rounded-full 
+                hover:border-primary transition duration-200"
+              >
+                <Icon className="size-6" />
+              </a>
+            );
+          })}
+        </div>
+
+        <Button asChild className="mt-2 cursor-pointer" size="lg">
           <a href="#contact">Entrar em Contato</a>
         </Button>
       </div>

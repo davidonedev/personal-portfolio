@@ -26,7 +26,7 @@ import { ToolsCard } from "./ToolsCard";
 /**
  * Constants
  */
-import { education, experience, tools } from "@/constants";
+import { education, experience, tools } from "@/components/constants/index";
 
 
 
@@ -41,7 +41,7 @@ export const Resume = () => {
         id="resume"
     >
         <SectionHeader 
-        subtitle="Trajetória" 
+        subtitle="Educação" 
         title=""
         />
 
@@ -74,7 +74,7 @@ export const Resume = () => {
 
             <motion.div variants={fadeUp}>
                 <h2 className="text-3xl font-semibold 
-                mb-8">Experiência</h2>
+                mb-8"></h2>
 
                 <div className="space-y-8 border-l 
                  border-border pl-6">

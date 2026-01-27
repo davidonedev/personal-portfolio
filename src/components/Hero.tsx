@@ -40,7 +40,7 @@ export const Hero = () => {
         className="flex items-center
             justify-center py-1 gap-2 border border-gray-500 rounded-sm w-32"
       >
-        <SparkleIcon size={15} /> <span>Informações</span>
+        <SparkleIcon size={15} /> <span>Bem vindo</span>
       </motion.p>
 
       <motion.h1
@@ -57,11 +57,11 @@ export const Hero = () => {
       <motion.div variants={fadeUp} className="mt-5 flex gap-2">
         <Button asChild>
           <a className="cursor-pointer" href="#projects">
-            Meus Projetos
+            Meus Projetos10
           </a>
         </Button>
 
-        <Button asChild variant="outline">
+        {/* <Button asChild variant="outline">
           <a
             href="/cv/Currículo - David Alves 2025.pdf"
             download
@@ -70,7 +70,7 @@ export const Hero = () => {
             <Download className="h-4 w-4" />
             Download CV
           </a>
-        </Button>
+        </Button> */}
       </motion.div>
     </motion.section>
   );

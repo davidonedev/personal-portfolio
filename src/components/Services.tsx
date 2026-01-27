@@ -25,7 +25,7 @@ import { ServiceCard } from "@/components/ServiceCard";
 /**
  * Constants
  */
-import { services } from "@/constants";
+import { services } from "@/components/constants/index";
 
 export const Services = () => {
     return (

@@ -23,7 +23,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 /**
  * Constants
  */
-import { projectsData } from '@/constants'
+import { projectsData } from '@/components/constants/index'
 import { ProjectCard } from "@/components/ProjectCard";
 
 export const Projects = () => {
@@ -37,7 +37,7 @@ export const Projects = () => {
         id="projects"
         >
             <SectionHeader 
-            title="Meus Projetos"
+            title="Meus Projetos22"
             subtitle="Projetos"
             />
 

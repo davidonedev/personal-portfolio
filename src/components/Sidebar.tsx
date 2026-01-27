@@ -33,7 +33,7 @@ import { MenuIcon } from "lucide-react";
 /**
  * Constants
  */
-import { navLinks, socialLinks } from "@/constants";
+import { navLinks, socialLinks } from "@/components/constants/index";
 
 export const Sidebar = () => {
   const [active, setActive] = useState("#hero");

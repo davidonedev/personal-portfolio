@@ -16,7 +16,7 @@ import { cn } from '@/lib/utils';
 /**
  * Constants
  */
-import { navLinks } from "@/constants";
+import { navLinks } from "@/components/constants/index";
 
 export const FloatingMenu = () => {
     const [active, setActive] = useState('#hero');
