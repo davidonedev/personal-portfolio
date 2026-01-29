@@ -82,9 +82,9 @@ const projectsData: ProjectType[] = [
     imgSrc: '/images/capa-vision.jpg',
     title: 'Full stack music app',
     tags: [
-  { label: 'Figma', href: 'https://figma.com' },
+  { label: 'Figma', href: 'https://www.figma.com/design/5zEj2MVURh7bBBwokxDQ5D/Portf%C3%B3lio---Projetos?node-id=2523-20320&t=uRAhkYR4WkrVXDMw-1' },
 ],
-    projectLink: 'https://www.figma.com/design/5zEj2MVURh7bBBwokxDQ5D/Portf%C3%B3lio---Projetos?node-id=2523-20320&t=uRAhkYR4WkrVXDMw-1',
+    projectLink: 'https://musify-5al0.onrender.com/',
   },
   {
     imgSrc: '/images/monoburguer.png',
