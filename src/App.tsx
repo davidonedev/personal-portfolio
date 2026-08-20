@@ -37,8 +37,8 @@ export const App = () => {
     mx-auto p-10 max-w-4xl lg:pr-10 lg:pl-0 lg:max-w-6xl">
       <Hero/>
       <Projects />
-      <About />
       <Services />
+      <About />
       <Resume />
       <Contact />
     </main>

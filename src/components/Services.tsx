@@ -47,12 +47,13 @@ export const Services = () => {
             whileInView='visible'
             viewport={{ once: true, amount: 0.3}}
             variants={staggerContainer(0.5)}
-            className="grid md:grid-cols-2 gap-10 mt-10"
+            className="grid md:grid-cols-2 gap-6 mt-10"
         >
             {services.map((service) => (
-                <motion.div 
-                    key={service.title} 
+                <motion.div
+                    key={service.title}
                     variants={fadeUp}
+                    className="h-full"
                     >
                         <ServiceCard service={service}/>
                 </motion.div>

@@ -47,7 +47,7 @@ export const Resume = () => {
 
         <motion.p 
         variants={fadeUp} 
-        className="mt-4 text-neutral-300"
+        className="mt-4 text-muted-foreground"
         >
             Resumo das minhas experiências, formações e cursos ao longo dos anos 
             na área de design e desenvolvimento.

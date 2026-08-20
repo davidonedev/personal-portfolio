@@ -34,16 +34,16 @@ export const About = () => {
 
       <motion.p
         variants={fadeUp}
-        className="mt-4 text-neutral-100 text-[20px] md:w-210 2xl:w-250 grid-cols-2"
+        className="mt-4 text-foreground text-[20px] md:w-210 2xl:w-250 grid-cols-2"
       >
           Opa, beleza? Muito bom ver você por aqui!
           <br />
           <br />
-          Me chamo David e, pros mais íntimos, me chamam de <a className="underline decoration-emerald-600 hyphens-manual">Deivão</a>.
+          Me chamo David e, pros mais íntimos, me chamam de <a className="underline decoration-brand hyphens-manual">Deivão</a>.
           <br />
           <br />
-          Tenho 25 anos, me formei recentemente em Análise e Desenvolvimento 
-          de Sistemas, e desde de muito novo sempre fui muito <a className="underline decoration-emerald-600 hyphens-manual">proativo</a> com tudo que me interessava e me despertava <a className="underline decoration-emerald-600 hyphens-manual">curiosidade</a>, 
+          Tenho 25 anos, me formei recentemente em Análise e Desenvolvimento
+          de Sistemas, e desde de muito novo sempre fui muito <a className="underline decoration-brand hyphens-manual">proativo</a> com tudo que me interessava e me despertava <a className="underline decoration-brand hyphens-manual">curiosidade</a>,
           assim foi com a área da tecnologia.
           <br />
           <br />
@@ -54,7 +54,7 @@ export const About = () => {
           <br />
           <br />
           Muitas pessoas dizem que sou perfeccionista, mas apenas procuro sempre entregar o meu melhor.
-          Hoje, unindo <a className="underline decoration-emerald-600 hyphens-manual">design e programação</a>, tenho cada vez mais certeza de que
+          Hoje, unindo <a className="underline decoration-brand hyphens-manual">design e programação</a>, tenho cada vez mais certeza de que
           estou no lugar certo.
       </motion.p>
 

@@ -46,7 +46,7 @@ export const ProjectCard = ({ imgSrc, tags, title }: ProjectType) => {
             onClick={(e) => e.stopPropagation()}
             className="
         bg-background hover:bg-primary
-        hover:text-black py-1 px-2
+        hover:text-primary-foreground py-1 px-2
         rounded-sm text-sm cursor-pointer
       "
           >
