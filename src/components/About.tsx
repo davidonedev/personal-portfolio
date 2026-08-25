@@ -39,23 +39,19 @@ export const About = () => {
           Opa, beleza? Muito bom ver você por aqui!
           <br />
           <br />
-          Me chamo David e, pros mais íntimos, me chamam de <a className="underline decoration-brand hyphens-manual">Deivão</a>.
+          Me chamo David, tenho 26 anos e sou desenvolvedor front-end.
           <br />
           <br />
-          Tenho 25 anos, me formei recentemente em Análise e Desenvolvimento
-          de Sistemas, e desde de muito novo sempre fui muito <a className="underline decoration-brand hyphens-manual">proativo</a> com tudo que me interessava e me despertava <a className="underline decoration-brand hyphens-manual">curiosidade</a>,
-          assim foi com a área da tecnologia.
+          Formado em Análise e Desenvolvimento de Sistemas, iniciei minha carreira em 2024 na Bosch Brasil, 
+          onde tive contato com o ambiente de uma multinacional e com processos de desenvolvimento em escala.
           <br />
           <br />
-          Deis de muito novo eu sempre fui de fazer desenhos incríveis 
-          que pra minha idade era muito avançado, e foi dai 
-          que despertou a minha vontade de desfrutar na área de 
-          design e trazer experiências incríveis pros usuários.
+
+          Atualmente, meu foco está em construir interfaces limpas, responsivas e centradas na experiência do usuário. 
+          Valorizo código bem estruturado, atenção aos detalhes e entregas que funcionam de verdade.
           <br />
           <br />
-          Muitas pessoas dizem que sou perfeccionista, mas apenas procuro sempre entregar o meu melhor.
-          Hoje, unindo <a className="underline decoration-brand hyphens-manual">design e programação</a>, tenho cada vez mais certeza de que
-          estou no lugar certo.
+          Fique a vontade para explorar meus projetos e entrar em contato.
       </motion.p>
 
       <motion.div variants={fadeUp} transition={{ delay: 0.2 }}>
