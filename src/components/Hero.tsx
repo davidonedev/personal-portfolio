@@ -38,7 +38,7 @@ export const Hero = () => {
       <motion.p
         variants={fadeUp}
         className="flex items-center
-            justify-center py-1 gap-2 border border-gray-500 rounded-sm w-32"
+            justify-center py-1 gap-2 border border-border rounded-sm w-32"
       >
         <SparkleIcon size={15} /> <span>Bem vindo</span>
       </motion.p>
@@ -50,8 +50,8 @@ export const Hero = () => {
             md:leading-16"
       >
         Olá, sou <span className="lowercase">o</span>{" "}
-        <span className="text-primary">David</span> UI/UX designer & frontend
-        developer.
+        <span className="text-primary">David</span> Analista de
+        Desenvolvimento Frontend.
       </motion.h1>
 
       <motion.div variants={fadeUp} className="mt-5 flex gap-2">

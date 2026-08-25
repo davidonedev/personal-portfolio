@@ -24,6 +24,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 /**
  * Assets
@@ -40,13 +41,19 @@ export const Sidebar = () => {
 
   return (
     <>
+      <ThemeToggle
+        className="m-4 fixed top-4 right-20 z-50 border-2
+        hover:border-primary bg-secondary py-5 px-5
+        rounded-full hover:text-primary cursor-pointer lg:hidden"
+      />
+
       <Sheet>
         <SheetTrigger asChild>
           <Button
             variant="ghost"
             size="icon"
-            className="m-4 fixed top-4 right-4 z-50 border-2 
-          hover:border-primary bg-neutral-800 py-5 px-5
+            className="m-4 fixed top-4 right-4 z-50 border-2
+          hover:border-primary bg-secondary py-5 px-5
           rounded-full hover:text-primary cursor-pointer"
           >
             <MenuIcon size={30} />
@@ -55,8 +62,8 @@ export const Sidebar = () => {
 
         <SheetContent
           side="right"
-          className="w-84 bg-neutral-900 
-        text-white py-6 pl-10"
+          className="w-84 bg-card
+        text-card-foreground py-6 pl-10"
         >
           <SheetTitle
             className="text-lg 
@@ -75,7 +82,7 @@ export const Sidebar = () => {
                   key={link.label}
                   onClick={() => setActive(link.link)}
                   className={cn(
-                    "text-neutral-300 flex items-center gap-2 hover:text-primary transition-colors duration-200 text-base",
+                    "text-muted-foreground flex items-center gap-2 hover:text-primary transition-colors duration-200 text-base",
                     active === link.link && "text-primary"
                   )}
                 >
@@ -87,7 +94,7 @@ export const Sidebar = () => {
 
           <div className="mt-30">
             <p className="pb-2">Redes Sociais</p>
-            <div className="flex gap-3 text-neutral-500">
+            <div className="flex gap-3 text-muted-foreground">
               {socialLinks.map((social, i) => {
                 const Icon = social.icon;
 
@@ -95,8 +102,8 @@ export const Sidebar = () => {
                   <a
                     key={i}
                     href={social.link}
-                    className="hover:text-primary 
-                    border-2 border-neutral-500 p-2 rounded-full
+                    className="hover:text-primary
+                    border-2 border-border p-2 rounded-full
                     hover:border-primary transition duration-200"
                   >
                     <Icon className="size-4" />

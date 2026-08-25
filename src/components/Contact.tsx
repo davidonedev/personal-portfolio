@@ -13,6 +13,7 @@ import { useForm } from "react-hook-form";
  * Custom modules
  */
 import { fadeUp } from "@/lib/animation";
+import { toast } from "@/hooks/use-toast";
 
 /**
  * Components
@@ -67,9 +68,9 @@ const onSubmit = async (values: ContactFormValues) => {
     }
 
     form.reset();
-    alert("Mensagem enviada com sucesso!");
-  } catch (error) {
-    alert("Erro ao enviar. Tente novamente.");
+    toast.success("Mensagem enviada com sucesso!");
+  } catch {
+    toast.error("Erro ao enviar. Tente novamente.");
   }
 };
 
@@ -175,7 +176,7 @@ return (
                   <Textarea
                   placeholder="Escreva uma mensagem ..."
                   className="h-36 border-0"
-                  { ... field }
+                  {...field}
                   />
                 </FormControl>
 

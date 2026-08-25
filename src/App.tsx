@@ -18,6 +18,7 @@ import { About } from "@/components/About";
 import { Services } from "@/components/Services";
 import { Resume } from "@/components/Resume";
 import { Contact } from "@/components/Contact";
+import { Toaster } from "@/components/ui/toaster";
 
 export const App = () => {
   useEffect(() => {
@@ -33,14 +34,18 @@ export const App = () => {
   }, []);
 
   return (
-    <main className="flex flex-col container 
-    mx-auto p-10 max-w-4xl lg:pr-10 lg:pl-0 lg:max-w-6xl">
-      <Hero/>
-      <Projects />
-      <About />
-      <Services />
-      <Resume />
-      <Contact />
-    </main>
-  ) 
+    <>
+      <main className="flex flex-col container
+      mx-auto p-10 max-w-4xl lg:pr-10 lg:pl-0 lg:max-w-6xl">
+        <Hero/>
+        <About />
+        <Projects />
+        <Services />
+        <Resume />
+        <Contact />
+      </main>
+
+      <Toaster />
+    </>
+  )
 };

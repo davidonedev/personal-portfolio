@@ -23,7 +23,7 @@ export const ToolsCard = ({ tool } : { tool: ToolsType }) => {
     return (
         <motion.div 
         variants={fadeUp}
-        className="border border-neutral-700 rounded-md flex justify-center
+        className="border border-border rounded-md flex justify-center
         items-center flex-col py-4"
         >
             <img 

@@ -18,19 +18,22 @@ import type {
  * Assets
  */
 import {
+  Bot,
+  BrainCircuit,
   Briefcase,
+  Code2,
   Github,
   FileText,
-  Globe,
+  GitBranch,
   Home,
   Instagram,
-  Layers,
+  Languages,
   Mail,
   Palette,
-  Rocket,
+  Plug,
   Settings,
-  Smartphone,
   User,
+  Workflow,
 } from 'lucide-react';
 
 const navLinks: LinksType[] = [
@@ -167,34 +170,52 @@ const tools: ToolsType[] = [
 
 const services: ServiceType[] = [
   {
-    title: 'Identidade Visual',
-    desc: 'Desenvolvo identidades visuais estratégicas e inovadoras, criando soluções que fortalecem a presença e a comunicação de marcas de maneira impactante e memorável.',
-    projects: '2 Anos de Experiência',
-    icon: <Palette className='h-6 w-6 text-green-400' />,
+    title: 'Integrações & APIs',
+    desc: 'Experiência com integração de APIs REST, análise de endpoints, documentação e testes de requisições utilizando Swagger.',
+    projects: '1 Ano de Experiência',
+    icon: <Plug className='h-6 w-6 text-brand' />,
   },
   {
-    title: 'UX Design',
-    desc: 'Desenvolvo experiências digitais centradas no usuário, otimizando toda a jornada com design funcional, prototipação e estética para criar uma interação fluida e memorável.',
-    projects: '2 Anos de Experiência',
-    icon: <Layers className='h-6 w-6 text-green-400' />,
+    title: 'CI/CD & Azure DevOps',
+    desc: 'Experiência com pipelines de CI/CD, automação de builds, validações e entregas de aplicações utilizando Azure DevOps.',
+    projects: '2 Anos e Meio de Experiência',
+    icon: <Workflow className='h-6 w-6 text-brand' />,
   },
   {
-    title: 'Desenvolvedor Web',
-    desc: 'Desenvolvo soluções web responsivas, criando interfaces funcionais e otimizadas, focando na experiência do usuário, performance e acessibilidade em todas as plataformas.',
+    title: 'Git & Versionamento',
+    desc: 'Experiência com Git para versionamento de código, criação de branches, commits, resolução de conflitos e Pull Requests.',
     projects: '2 Anos de Experiência',
-    icon: <Globe className='h-6 w-6 text-green-400' />,
+    icon: <GitBranch className='h-6 w-6 text-brand' />,
   },
   {
-    title: 'Photoshop',
-    desc: 'Crio designs visualmente impactantes no Photoshop, desenvolvendo soluções criativas e refinadas para atender às necessidades específicas de cada projeto.',
-    projects: '5 Anos de Experiência',
-    icon: <Smartphone className='h-6 w-6 text-green-400' />,
+    title: 'Inglês',
+    desc: 'Inglês em nível básico/intermediário, atualmente em desenvolvimento contínuo por meio de aulas particulares e prática regular.',
+    projects: '',
+    icon: <Languages className='h-6 w-6 text-brand' />,
   },
   {
-    title: 'Figma',
-    desc: 'Desenvolvo interfaces digitais no Figma, criando protótipos interativos e soluções de design que garantem uma experiência de usuário intuitiva e eficiente.',
+    title: 'Desenvolvimento de Sistemas',
+    desc: 'Atuação no desenvolvimento de softwares desafiadores e soluções modernas, utilizando Inteligência Artificial como apoio na criação, evolução e otimização de aplicações, sempre buscando qualidade, eficiência e boas práticas de desenvolvimento.',
     projects: '2 Anos de Experiência',
-    icon: <Rocket className='h-6 w-6 text-green-400' />,
+    icon: <BrainCircuit className='h-6 w-6 text-brand' />,
+  },
+  {
+    title: 'React, TypeScript & Tailwind CSS',
+    desc: 'Experiência no desenvolvimento de aplicações web modernas e responsivas utilizando React, TypeScript e Tailwind CSS, com foco em componentização, organização do código, performance e boa experiência do usuário.',
+    projects: '2 Anos de Experiência',
+    icon: <Code2 className='h-6 w-6 text-brand' />,
+  },
+  {
+    title: 'UI/UX & Design de Produto',
+    desc: 'Conhecimento em UI/UX Design, experiência do usuário, identidade visual, Design Systems, prototipação, jornada do usuário e design de produto, aplicando conceitos visuais e funcionais para criar interfaces intuitivas e consistentes.',
+    projects: '2 Anos de Experiência · Photoshop: 6 Anos de Experiência',
+    icon: <Palette className='h-6 w-6 text-brand' />,
+  },
+  {
+    title: 'IA & Automação de Processos',
+    desc: 'Experiência na criação de automações e POC (Proof of Concept - Prova de Conceito) com Inteligência Artificial para projetos internos, buscando trazer novas ideias de projetos, reduzir tarefas manuais, melhorar processos e aumentar a eficiência das soluções desenvolvidas.',
+    projects: '2 Anos de Experiência',
+    icon: <Bot className='h-6 w-6 text-brand' />,
   },
 ];
 

@@ -25,7 +25,7 @@ export const SectionHeader = ({title, subtitle} : {title: String; subtitle: stri
     <motion.p 
     variants={fadeUp} 
     className="flex items-center justify-center
-    py-1 gap-2 border border-neutral-600
+    py-1 gap-2 border border-border
     rounded-sm w-32"
     >
         <SparkleIcon size={15} /> {subtitle}
